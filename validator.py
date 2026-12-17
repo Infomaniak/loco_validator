@@ -152,6 +152,7 @@ cross_locale_rules = [
         "onboardingExpirationSubtitleArgument",  # SwissTransfer
         "onboardingExpirationSubtitleTemplate",  # SwissTransfer
         "sharedConflictDescription",  # kDrive
+        "atReminder",  # Calendar
         "recurrencePatternDayOfMonth",  # Calendar
     ]),
     ConsistentEndingRule("\\n"),
